@@ -1,0 +1,30 @@
+# Бинарники
+*.exe
+*.out
+
+# Объектные файлы  
+*.o
+*.obj
+
+# Файлы отладки
+*.pdb
+*.ilk
+
+# Папки сборки
+build/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# VS Code
+.vscode/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
